@@ -1,0 +1,9 @@
+streamlit
+ollama
+fpdf
+python-docx
+SpeechRecognition
+pypdf
+pytesseract
+Pillow
+pyaudio
